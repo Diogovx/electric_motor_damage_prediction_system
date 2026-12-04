@@ -1,0 +1,13 @@
+tcc/motor/status {"state":"online"}
+tcc/motor/status {"state":"offline"}
+tcc/motor/status {"state":"online"}
+tcc/motor/status {"state":"running","version":5,"motor":"jgb_adxl","trial":0,"detail":"configuracao aplicada"}
+tcc/motor/status {"state":"rollback","version":5,"motor":"jgb_adxl","trial":0,"detail":"falha ao aplicar a nova configuracao"}
+tcc/motor/status {"state":"offline"}
+tcc/motor/status {"state":"online"}
+tcc/motor/status {"state":"running","version":5,"motor":"jgb_adxl","trial":0,"detail":"configuracao aplicada"}
+tcc/motor/status {"state":"rollback","version":5,"motor":"jgb_adxl","trial":0,"detail":"falha ao aplicar a nova configuracao"}
+tcc/motor/status {"state":"running","version":6,"motor":"jgb37_float32","trial":0,"detail":"configuracao aplicada"}
+tcc/motor/status {"state":"summary","trial":0,"tag":"jgb37_float32_v6","version":6,"transfer_ms":13.4,"persist_ms":377.3,"switch_ms":185.5,"refill_ms":2610.7,"reconf_ms":3194.3,"gap_ms":2869.8,"heap":184360}
+tcc/motor/status {"state":"offline"}
+tcc/motor/status {"state":"online"}

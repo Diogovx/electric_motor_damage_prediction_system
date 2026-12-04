@@ -1,0 +1,708 @@
+Saved PC:0x4037b62e
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x14f0
+load:0x403c8700,len:0xda0
+load:0x403cb700,len:0x2f58
+entry 0x403c8900
+I (24) boot: ESP-IDF 6.0.1 2nd stage bootloader
+I (24) boot: compile time Nov 15 2026 14:23:46
+I (25) boot: Multicore bootloader
+I (26) boot: chip revision: v0.2
+I (27) boot: efuse block revision: v1.3
+I (31) boot.esp32s3: Boot SPI Speed : 80MHz
+I (35) boot.esp32s3: SPI Mode       : DIO
+I (39) boot.esp32s3: SPI Flash Size : 8MB
+I (42) boot: Enabling RNG early entropy source...
+I (47) boot: Partition Table:
+I (49) boot: ## Label            Usage          Type ST Offset   Length
+I (56) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (62) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (69) boot:  2 factory          factory app      00 00 00010000 00200000
+I (75) boot:  3 storage          Unknown data     01 82 00210000 00100000
+I (82) boot: End of partition table
+I (85) esp_image: segment 0: paddr=00010020 vaddr=3c0d0020 size=2afd0h (176080) map
+I (124) esp_image: segment 1: paddr=0003aff8 vaddr=3fc97e00 size=05020h ( 20512) load
+I (129) esp_image: segment 2: paddr=00040020 vaddr=42000020 size=cb358h (832344) map
+I (279) esp_image: segment 3: paddr=0010b380 vaddr=3fc9ce20 size=00258h (   600) load
+I (279) esp_image: segment 4: paddr=0010b5e0 vaddr=40374000 size=13d4ch ( 81228) load
+I (300) esp_image: segment 5: paddr=0011f334 vaddr=50000000 size=00024h (    36) load
+I (309) boot: Loaded app from partition at offset 0x10000
+I (310) boot: Disabling RNG early entropy source...
+I (320) cpu_start: Multicore app
+I (328) cpu_start: GPIO 44 and 43 are used as console UART I/O pins
+I (329) cpu_start: Pro cpu start user code
+I (329) cpu_start: cpu freq: 160000000 Hz
+I (331) app_init: Application information:
+I (334) app_init: Project name:     tcc_monitoramento2
+I (339) app_init: App version:      46aafed-dirty
+I (344) app_init: Compile time:     Nov 15 2026 14:23:34
+I (349) app_init: ELF file SHA256:  b4b61c75e...
+I (353) app_init: ESP-IDF:          6.0.1
+I (357) efuse_init: Min chip rev:     v0.0
+I (361) efuse_init: Max chip rev:     v0.99 
+I (365) efuse_init: Chip rev:         v0.2
+I (369) heap_init: Initializing. RAM available for dynamic allocation:
+I (375) heap_init: At 3FCAA0F0 len 0003F620 (253 KiB): RAM
+I (380) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM
+I (385) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM
+I (390) heap_init: At 600FE000 len 00001FE8 (7 KiB): RTCRAM
+I (397) spi_flash: detected chip: boya
+I (399) spi_flash: flash io: dio
+W (402) spi_flash: Detected size(16384k) larger than the size in the binary image header(8192k). Using the size in the binary image header.
+I (415) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (421) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (428) main_task: Started on CPU0
+I (438) main_task: Calling app_main()
+I (438) MAIN: === Diagnostico de falhas em motores (TinyML) ===
+I (438) MAIN: ESP32-S3 | 2 nucleos | IDF 6.0.1 | heap livre 302612
+I (448) I2C_BUS: Barramento I2C inicializado
+I (448) I2C_BUS: SDA: GPIO 8
+I (448) I2C_BUS: SCL: GPIO 9
+I (458) STORAGE: LittleFS montado em /storage: 28672 de 1048576 bytes usados
+I (478) RECONF: ev=reconf_begin t_us=80413
+I (478) RECONF: ev=last_inference_old t_us=0
+I (488) RECONF: ev=old_released t_us=87243
+I (488) ADXL345: OK (endereco 0x53, 100 Hz, +-16 g)
+I (488) RECONF: ev=sensors_ready t_us=90255
+I (508) MODEL_MGR: Modelo lido de /storage/model.tflite (3520 bytes)
+I (518) MODEL_MGR: Arena: 964 de 8192 bytes usados
+I (518) MODEL_MGR: Pronto: entrada 39 valores (int8, scale=0.050743, zp=-92), saida 3 classes
+I (518) RECONF: ev=model_ready t_us=124572
+I (568) RECONF: ev=selftest_ok t_us=174577
+I (568) CTRL: STATUS {"state":"running","version":5,"motor":"jgb_adxl","trial":0,"detail":"configuracao aplicada"}
+I (578) NET: Rede: "DIOGO VELOZO" (salva no NVS) | broker mqtt://192.168.1.109:1883
+I (588) pp: pp rom version: e7ae62f
+I (588) net80211: net80211 rom version: e7ae62f
+I (588) RECONF: ev=first_sample t_us=193399
+I (598) wifi:wifi driver task: 3fcbb574, prio:23, stack:6656, core=0
+I (618) wifi:wifi firmware version: b37c951
+I (618) wifi:wifi certification version: v7.0
+I (618) wifi:config NVS flash: enabled
+I (618) wifi:config nano formatting: disabled
+I (618) wifi:Init data frame dynamic rx buffer num: 32
+I (628) wifi:Init static rx mgmt buffer num: 5
+I (628) wifi:Init management short buffer num: 32
+I (628) wifi:Init dynamic tx buffer num: 32
+I (638) wifi:Init static tx FG buffer num: 2
+I (638) wifi:Init static rx buffer size: 1600
+I (648) wifi:Init static rx buffer num: 10
+I (648) wifi:Init dynamic rx buffer num: 32
+I (648) wifi_init: rx ba win: 6
+I (658) wifi_init: accept mbox: 6
+I (658) wifi_init: tcpip mbox: 32
+I (658) wifi_init: udp mbox: 6
+I (668) wifi_init: tcp mbox: 6
+I (668) wifi_init: tcp tx win: 5760
+I (668) wifi_init: tcp rx win: 5760
+I (668) wifi_init: tcp mss: 1440
+I (678) wifi_init: WiFi IRAM OP enabled
+I (678) wifi_init: WiFi RX IRAM OP enabled
+I (688) phy_init: phy_version 711,97bcf0a2,Aug 25 2025,19:04:10
+I (728) wifi:mode : sta (1c:db:d4:ad:d3:3c)
+I (728) wifi:enable tsf
+I (728) wifi:Set ps type: 0, coexist: 0
+
+I (728) main_task: Returned from app_main()
+I (738) wifi:new:<2,0>, old:<1,0>, ap:<255,255>, sta:<2,0>, prof:1, snd_ch_cfg:0x0
+I (748) wifi:state: init -> auth (0xb0)
+I (748) wifi:state: auth -> assoc (0x0)
+I (758) wifi:state: assoc -> run (0x10)
+I (1058) wifi:<ba-add>idx:0 (ifx:0, c0:25:2f:0b:54:dd), tid:0, ssn:2, winSize:64
+I (1058) wifi:connected with DIOGO VELOZO, aid = 6, channel 2, BW20, bssid = c0:25:2f:0b:54:dd
+I (1068) wifi:security: WPA2-PSK, phy: bgn, rssi: -27, cipher(pairwise:0x3, group:0x3), pmf:0
+I (1078) wifi:pm start, type: 0
+
+I (1078) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us
+I (1088) wifi:set rx beacon pti, rx_bcn_pti: 0, bcn_timeout: 25000, mt_pti: 0, mt_time: 10000
+I (1118) wifi:AP's beacon interval = 102400 us, DTIM period = 1
+I (1578) ACQ: 100 amostras/s | leituras invalidas=0 | atrasos=0
+I (2108) esp_netif_handlers: sta ip: 192.168.1.108, mask: 255.255.255.0, gw: 192.168.1.1
+I (2108) NET: IP obtido: 192.168.1.108
+I (2128) NET: MQTT conectado
+I (2588) ACQ: 101 amostras/s | leituras invalidas=0 | atrasos=0
+I (3188) RECONF: ev=first_inference_valid t_us=2791364
+I (3188) INFER: Saudavel | DSP 47 ms, NN 903 us
+I (3188) INFER: 1 janelas/s
+I (3308) INFER: Saudavel | DSP 44 ms, NN 905 us
+I (3428) INFER: Saudavel | DSP 44 ms, NN 905 us
+I (3548) INFER: Saudavel | DSP 44 ms, NN 900 us
+I (3588) ACQ: 100 amostras/s | leituras invalidas=0 | atrasos=0
+I (3668) INFER: Saudavel | DSP 44 ms, NN 907 us
+I (3788) INFER: Saudavel | DSP 45 ms, NN 908 us
+I (3908) INFER: Saudavel | DSP 45 ms, NN 901 us
+I (4028) INFER: Saudavel | DSP 44 ms, NN 901 us
+I (4148) INFER: Saudavel | DSP 45 ms, NN 961 us
+I (4268) INFER: Saudavel | DSP 44 ms, NN 906 us
+I (4268) INFER: 9 janelas/s
+I (4388) INFER: Saudavel | DSP 45 ms, NN 964 us
+I (4508) INFER: Saudavel | DSP 45 ms, NN 963 us
+I (4588) ACQ: 100 amostras/s | leituras invalidas=0 | atrasos=0
+I (4628) INFER: Saudavel | DSP 46 ms, NN 963 us
+I (4748) INFER: Saudavel | DSP 45 ms, NN 964 us
+I (4868) INFER: Saudavel | DSP 45 ms, NN 968 us
+I (4988) INFER: Saudavel | DSP 44 ms, NN 962 us
+I (5108) INFER: Saudavel | DSP 45 ms, NN 1056 us
+I (5228) INFER: Saudavel | DSP 45 ms, NN 962 us
+I (5348) INFER: Saudavel | DSP 45 ms, NN 904 us
+I (5348) INFER: 9 janelas/s
+I (5468) INFER: Saudavel | DSP 44 ms, NN 965 us
+I (5588) INFER: Saudavel | DSP 46 ms, NN 963 us
+I (5598) ACQ: 101 amostras/s | leituras invalidas=0 | atrasos=0
+I (5708) INFER: Saudavel | DSP 44 ms, NN 961 us
+I (5828) INFER: Saudavel | DSP 45 ms, NN 964 us
+I (5948) INFER: Saudavel | DSP 45 ms, NN 964 us
+I (6068) INFER: Saudavel | DSP 45 ms, NN 964 us
+I (6188) INFER: Saudavel | DSP 46 ms, NN 960 us
+I (6308) INFER: Saudavel | DSP 44 ms, NN 963 us
+I (6428) INFER: Saudavel | DSP 44 ms, NN 963 us
+I (6428) INFER: 9 janelas/s
+I (6548) INFER: Saudavel | DSP 45 ms, NN 962 us
+I (6598) ACQ: 100 amostras/s | leituras invalidas=0 | atrasos=0
+I (6668) INFER: Saudavel | DSP 45 ms, NN 962 us
+I (6788) INFER: Saudavel | DSP 45 ms, NN 963 us
+I (6908) INFER: Saudavel | DSP 44 ms, NN 900 us
+I (7028) INFER: Saudavel | DSP 44 ms, NN 961 us
+I (7148) INFER: Saudavel | DSP 45 ms, NN 899 us
+I (7268) INFER: Saudavel | DSP 45 ms, NN 909 us
+I (7388) INFER: Saudavel | DSP 45 ms, NN 900 us
+I (7508) INFER: Saudavel | DSP 44 ms, NN 902 us
+I (7508) INFER: 9 janelas/s
+I (7598) ACQ: 100 amostras/s | leituras invalidas=0 | atrasos=0
+I (7628) INFER: Saudavel | DSP 45 ms, NN 960 us
+I (7748) INFER: Saudavel | DSP 45 ms, NN 963 us
+I (7868) INFER: Saudavel | DSP 45 ms, NN 969 us
+I (7988) INFER: Saudavel | DSP 45 ms, NN 963 us
+I (8108) INFER: Saudavel | DSP 47 ms, NN 963 us
+I (8228) INFER: Saudavel | DSP 46 ms, NN 962 us
+I (8348) INFER: Saudavel | DSP 44 ms, NN 902 us
+I (8468) INFER: Saudavel | DSP 44 ms, NN 964 us
+I (8588) INFER: Saudavel | DSP 45 ms, NN 903 us
+I (8588) INFER: 9 janelas/s
+I (8608) ACQ: 101 amostras/s | leituras invalidas=0 | atrasos=0
+I (8708) INFER: Saudavel | DSP 45 ms, NN 964 us
+I (8828) INFER: Saudavel | DSP 46 ms, NN 960 us
+I (8948) INFER: Saudavel | DSP 44 ms, NN 901 us
+I (9068) INFER: Saudavel | DSP 44 ms, NN 903 us
+I (9188) INFER: Saudavel | DSP 44 ms, NN 902 us
+I (9308) INFER: Saudavel | DSP 45 ms, NN 901 us
+I (9428) INFER: Saudavel | DSP 45 ms, NN 904 us
+I (9548) INFER: Saudavel | DSP 45 ms, NN 962 us
+I (9608) ACQ: 100 amostras/s | leituras invalidas=0 | atrasos=0
+I (9668) INFER: Saudavel | DSP 44 ms, NN 968 us
+I (9668) INFER: 9 janelas/s
+I (9788) INFER: Saudavel | DSP 44 ms, NN 962 us
+I (9908) INFER: Saudavel | DSP 44 ms, NN 967 us
+I (10038) INFER: Saudavel | DSP 57 ms, NN 967 us
+I (10038) RECONF: ev=rx_first t_us=9598979
+I (10048) RECONF: ev=rx_done t_us=9601415
+I (10148) INFER: Saudavel | DSP 47 ms, NN 914 us
+I (10258) INFER: Saudavel | DSP 45 ms, NN 964 us
+I (10328) RECONF: ev=files_ok t_us=9930703
+I (10378) INFER: Saudavel | DSP 45 ms, NN 965 us
+I (10388) RECONF: ev=reconf_begin t_us=9996489
+I (10388) RECONF: ev=last_inference_old t_us=9985477
+I (10398) RECONF: ev=old_released t_us=10003506
+I (10398) INA219: OK (endereco 0x40, config 0x399F, shunt 0.100 ohm)
+I (10398) RECONF: ev=sensors_ready t_us=10006160
+E (10408) MODEL_MGR: Arena de 512 bytes e pequena demais (minimo 1024)
+E (10408) CTRL: Falha ao ajustar a arena do modelo
+W (10418) CTRL: Falha ao aplicar a nova configuracao: voltando a anterior
+I (10678) RECONF: ev=reconf_begin t_us=10284342
+I (10678) RECONF: ev=last_inference_old t_us=9985477
+I (10688) RECONF: ev=old_released t_us=10292214
+I (10688) ADXL345: OK (endereco 0x53, 100 Hz, +-16 g)
+I (10688) RECONF: ev=sensors_ready t_us=10294768
+I (10698) MODEL_MGR: Arena: 964 de 8192 bytes usados
+I (10698) MODEL_MGR: Pronto: entrada 39 valores (int8, scale=0.050743, zp=-92), saida 3 classes
+I (10708) MODEL_MGR: Modelo lido de /storage/model.tflite (3520 bytes)
+I (10718) MODEL_MGR: Arena: 964 de 8192 bytes usados
+I (10718) MODEL_MGR: Pronto: entrada 39 valores (int8, scale=0.050743, zp=-92), saida 3 classes
+I (10728) RECONF: ev=model_ready t_us=10328767
+I (10778) RECONF: ev=selftest_ok t_us=10379613
+I (10778) CTRL: STATUS {"state":"running","version":5,"motor":"jgb_adxl","trial":0,"detail":"configuracao aplicada"}
+I (10778) CTRL: STATUS {"state":"rollback","version":5,"motor":"jgb_adxl","trial":0,"detail":"falha ao aplicar a nova configuracao"}
+I (10788) RECONF: ev=first_sample t_us=10389882
+I (11778) ACQ: 100 amostras/s | leituras invalidas=0 | atrasos=1
+I (12778) ACQ: 100 amostras/s | leituras invalidas=0 | atrasos=0
+I (13388) RECONF: ev=first_inference_valid t_us=12989521
+I (13388) INFER: Falha de engrenagem | DSP 45 ms, NN 964 us
+I (13388) INFER: 1 janelas/s
+I (13508) INFER: Falha de engrenagem | DSP 45 ms, NN 959 us
+I (13628) INFER: Falha de engrenagem | DSP 45 ms, NN 960 us
+I (13748) INFER: Falha de engrenagem | DSP 45 ms, NN 962 us
+I (13788) ACQ: 101 amostras/s | leituras invalidas=0 | atrasos=0
+I (13868) INFER: Falha de engrenagem | DSP 47 ms, NN 969 us
+I (13988) INFER: Falha de engrenagem | DSP 44 ms, NN 965 us
+I (14108) INFER: Falha de engrenagem | DSP 45 ms, NN 963 us
+I (14228) INFER: Saudavel | DSP 45 ms, NN 962 us
+I (14348) INFER: Saudavel | DSP 45 ms, NN 958 us
+I (14468) INFER: Saudavel | DSP 45 ms, NN 961 us
+I (14468) INFER: 9 janelas/s
+I (14588) INFER: Saudavel | DSP 45 ms, NN 964 us
+I (14708) INFER: Saudavel | DSP 44 ms, NN 961 us
+I (14788) ACQ: 100 amostras/s | leituras invalidas=0 | atrasos=0
+I (14828) INFER: Saudavel | DSP 45 ms, NN 965 us
+I (14948) INFER: Saudavel | DSP 45 ms, NN 970 us
+I (15068) INFER: Saudavel | DSP 45 ms, NN 962 us
+I (15188) INFER: Saudavel | DSP 45 ms, NN 965 us
+I (15308) INFER: Saudavel | DSP 44 ms, NN 965 us
+I (15428) INFER: Saudavel | DSP 44 ms, NN 963 us
+I (15548) INFER: Saudavel | DSP 44 ms, NN 1207 us
+I (15548) INFER: 9 janelas/s
+I (15668) INFER: Saudavel | DSP 45 ms, NN 963 us
+I (15788) INFER: Saudavel | DSP 45 ms, NN 960 us
+I (15788) ACQ: 100 amostras/s | leituras invalidas=0 | atrasos=0
+I (15908) INFER: Saudavel | DSP 44 ms, NN 962 us
+I (16028) INFER: Saudavel | DSP 44 ms, NN 904 us
+I (16148) INFER: Saudavel | DSP 45 ms, NN 965 us
+I (16268) INFER: Saudavel | DSP 45 ms, NN 906 us
+I (16388) INFER: Saudavel | DSP 47 ms, NN 965 us
+I (16508) INFER: Saudavel | DSP 45 ms, NN 902 us
+I (16628) INFER: Saudavel | DSP 45 ms, NN 963 us
+I (16628) INFER: 9 janelas/s
+I (16748) INFER: Saudavel | DSP 45 ms, NN 965 us
+I (16788) ACQ: 100 amostras/s | leituras invalidas=0 | atrasos=0
+I (16868) INFER: Saudavel | DSP 47 ms, NN 961 us
+I (16988) INFER: Saudavel | DSP 46 ms, NN 899 us
+I (17108) INFER: Saudavel | DSP 45 ms, NN 967 us
+I (17228) INFER: Saudavel | DSP 45 ms, NN 962 us
+I (17338) INFER: Saudavel | DSP 44 ms, NN 962 us
+I (17468) INFER: Saudavel | DSP 44 ms, NN 902 us
+I (17588) INFER: Saudavel | DSP 45 ms, NN 903 us
+I (17708) INFER: Saudavel | DSP 45 ms, NN 901 us
+I (17708) INFER: 9 janelas/s
+I (17798) ACQ: 101 amostras/s | leituras invalidas=0 | atrasos=0
+I (17828) INFER: Saudavel | DSP 45 ms, NN 962 us
+I (17948) INFER: Saudavel | DSP 45 ms, NN 907 us
+I (18068) INFER: Saudavel | DSP 44 ms, NN 966 us
+I (18188) INFER: Saudavel | DSP 44 ms, NN 966 us
+I (18308) INFER: Saudavel | DSP 44 ms, NN 961 us
+I (18428) INFER: Saudavel | DSP 45 ms, NN 903 us
+I (18548) INFER: Saudavel | DSP 45 ms, NN 963 us
+I (18668) INFER: Saudavel | DSP 45 ms, NN 962 us
+I (18788) INFER: Saudavel | DSP 44 ms, NN 960 us
+I (18788) INFER: 9 janelas/s
+I (18808) ACQ: 101 amostras/s | leituras invalidas=0 | atrasos=0
+I (18908) INFER: Saudavel | DSP 46 ms, NN 899 us
+I (19028) INFER: Saudavel | DSP 44 ms, NN 904 us
+I (19148) INFER: Saudavel | DSP 46 ms, NN 898 us
+I (19268) INFER: Saudavel | DSP 47 ms, NN 968 us
+I (19388) INFER: Saudavel | DSP 45 ms, NN 902 us
+I (19508) INFER: Saudavel | DSP 44 ms, NN 962 us
+I (19628) INFER: Saudavel | DSP 45 ms, NN 904 us
+I (19748) INFER: Saudavel | DSP 45 ms, NN 899 us
+I (19818) ACQ: 101 amostras/s | leituras invalidas=0 | atrasos=0
+I (19868) INFER: Saudavel | DSP 46 ms, NN 904 us
+I (19868) INFER: 9 janelas/s
+I (19988) INFER: Saudavel | DSP 45 ms, NN 900 us
+I (20108) INFER: Saudavel | DSP 45 ms, NN 906 us
+I (20228) INFER: Saudavel | DSP 44 ms, NN 904 us
+I (20348) INFER: Saudavel | DSP 44 ms, NN 900 us
+I (20468) INFER: Saudavel | DSP 45 ms, NN 905 us
+I (20588) INFER: Saudavel | DSP 46 ms, NN 900 us
+I (20708) INFER: Saudavel | DSP 45 ms, NN 901 us
+I (20818) ACQ: 100 amostras/s | leituras invalidas=0 | atrasos=0
+I (20828) INFER: Saudavel | DSP 45 ms, NN 902 us
+I (20948) INFER: Saudavel | DSP 44 ms, NN 965 us
+I (20948) INFER: 9 janelas/s
+I (21068) INFER: Saudavel | DSP 44 ms, NN 900 us
+I (21188) INFER: Saudavel | DSP 45 ms, NN 961 us
+I (21308) INFER: Saudavel | DSP 45 ms, NN 963 us
+I (21428) INFER: Saudavel | DSP 45 ms, NN 960 us
+I (21548) INFER: Saudavel | DSP 44 ms, NN 901 us
+I (21668) INFER: Saudavel | DSP 44 ms, NN 960 us
+I (21788) INFER: Saudavel | DSP 44 ms, NN 963 us
+I (21828) ACQ: 101 amostras/s | leituras invalidas=0 | atrasos=0
+I (21908) INFER: Saudavel | DSP 47 ms, NN 961 us
+I (22028) INFER: Saudavel | DSP 46 ms, NN 963 us
+I (22028) INFER: 9 janelas/s
+I (22148) INFER: Saudavel | DSP 46 ms, NN 963 us
+I (22268) INFER: Saudavel | DSP 44 ms, NN 963 us
+I (22388) INFER: Saudavel | DSP 45 ms, NN 964 us
+I (22508) INFER: Saudavel | DSP 44 ms, NN 964 us
+I (22628) INFER: Saudavel | DSP 45 ms, NN 964 us
+I (22748) INFER: Saudavel | DSP 47 ms, NN 967 us
+I (22828) ACQ: 100 amostras/s | leituras invalidas=0 | atrasos=0
+I (22868) INFER: Falha de engrenagem | DSP 46 ms, NN 960 us
+I (22988) INFER: Saudavel | DSP 44 ms, NN 967 us
+I (23108) INFER: Falha de engrenagem | DSP 45 ms, NN 962 us
+I (23108) INFER: 9 janelas/s
+I (23228) INFER: Saudavel | DSP 44 ms, NN 1218 us
+I (23348) INFER: Falha de engrenagem | DSP 45 ms, NN 961 us
+I (23468) INFER: Saudavel | DSP 45 ms, NN 962 us
+I (23588) INFER: Falha de engrenagem | DSP 45 ms, NN 960 us
+I (23708) INFER: Saudavel | DSP 44 ms, NN 965 us
+I (23828) INFER: Falha de engrenagem | DSP 44 ms, NN 960 us
+I (23828) ACQ: 100 amostras/s | leituras invalidas=0 | atrasos=0
+I (23948) INFER: Saudavel | DSP 47 ms, NN 1096 us
+I (24068) INFER: Falha de engrenagem | DSP 45 ms, NN 961 us
+I (24188) INFER: Falha de engrenagem | DSP 46 ms, NN 967 us
+I (24188) INFER: 9 janelas/s
+I (24308) INFER: Falha de engrenagem | DSP 44 ms, NN 963 us
+I (24428) INFER: Falha de engrenagem | DSP 44 ms, NN 962 us
+I (24548) INFER: Falha de engrenagem | DSP 44 ms, NN 963 us
+I (24668) INFER: Falha de engrenagem | DSP 45 ms, NN 964 us
+I (24788) INFER: Falha de engrenagem | DSP 45 ms, NN 964 us
+I (24838) ACQ: 101 amostras/s | leituras invalidas=0 | atrasos=0
+I (24908) INFER: Falha de engrenagem | DSP 45 ms, NN 959 us
+I (25028) INFER: Saudavel | DSP 44 ms, NN 964 us
+I (25148) INFER: Falha de engrenagem | DSP 45 ms, NN 963 us
+I (25268) INFER: Falha de engrenagem | DSP 44 ms, NN 958 us
+I (25268) INFER: 9 janelas/s
+I (25388) INFER: Saudavel | DSP 45 ms, NN 962 us
+I (25508) INFER: Saudavel | DSP 45 ms, NN 958 us
+I (25628) INFER: Saudavel | DSP 45 ms, NN 963 us
+I (25748) INFER: Saudavel | DSP 45 ms, NN 968 us
+I (25838) ACQ: 100 amostras/s | leituras invalidas=0 | atrasos=0
+I (25868) INFER: Saudavel | DSP 45 ms, NN 957 us
+I (25988) INFER: Saudavel | DSP 47 ms, NN 961 us
+I (26108) INFER: Saudavel | DSP 45 ms, NN 961 us
+I (26228) INFER: Saudavel | DSP 45 ms, NN 963 us
+I (26348) INFER: Saudavel | DSP 45 ms, NN 962 us
+I (26348) INFER: 9 janelas/s
+I (26468) INFER: Saudavel | DSP 44 ms, NN 962 us
+I (26588) INFER: Saudavel | DSP 45 ms, NN 965 us
+I (26708) INFER: Saudavel | DSP 44 ms, NN 965 us
+I (26828) INFER: Saudavel | DSP 45 ms, NN 964 us
+I (26848) ACQ: 101 amostras/s | leituras invalidas=0 | atrasos=0
+I (26948) INFER: Saudavel | DSP 45 ms, NN 963 us
+I (27068) INFER: Saudavel | DSP 45 ms, NN 962 us
+I (27188) INFER: Saudavel | DSP 44 ms, NN 965 us
+I (27308) INFER: Saudavel | DSP 44 ms, NN 965 us
+I (27428) INFER: Saudavel | DSP 45 ms, NN 964 us
+I (27428) INFER: 9 janelas/s
+I (27548) INFER: Saudavel | DSP 45 ms, NN 967 us
+I (27668) INFER: Saudavel | DSP 45 ms, NN 959 us
+I (27788) INFER: Saudavel | DSP 44 ms, NN 962 us
+I (27858) ACQ: 101 amostras/s | leituras invalidas=0 | atrasos=0
+I (27908) INFER: Saudavel | DSP 45 ms, NN 961 us
+I (28028) INFER: Saudavel | DSP 44 ms, NN 963 us
+I (28148) INFER: Saudavel | DSP 45 ms, NN 968 us
+I (28268) INFER: Saudavel | DSP 45 ms, NN 962 us
+I (28388) INFER: Saudavel | DSP 45 ms, NN 966 us
+I (28508) INFER: Saudavel | DSP 44 ms, NN 962 us
+I (28508) INFER: 9 janelas/s
+I (28628) INFER: Saudavel | DSP 45 ms, NN 966 us
+I (28748) INFER: Saudavel | DSP 45 ms, NN 968 us
+I (28858) ACQ: 100 amostras/s | leituras invalidas=0 | atrasos=0
+I (28868) INFER: Saudavel | DSP 46 ms, NN 963 us
+I (28988) INFER: Saudavel | DSP 47 ms, NN 963 us
+I (29108) INFER: Saudavel | DSP 45 ms, NN 969 us
+I (29228) INFER: Saudavel | DSP 44 ms, NN 963 us
+I (29348) INFER: Saudavel | DSP 44 ms, NN 961 us
+I (29468) INFER: Saudavel | DSP 44 ms, NN 960 us
+I (29588) INFER: Saudavel | DSP 45 ms, NN 964 us
+I (29588) INFER: 9 janelas/s
+I (29708) INFER: Saudavel | DSP 45 ms, NN 958 us
+I (29828) INFER: Saudavel | DSP 45 ms, NN 960 us
+I (29868) ACQ: 101 amostras/s | leituras invalidas=0 | atrasos=0
+I (29948) INFER: Saudavel | DSP 44 ms, NN 961 us
+I (30068) INFER: Saudavel | DSP 44 ms, NN 965 us
+I (30188) INFER: Saudavel | DSP 44 ms, NN 902 us
+I (30308) INFER: Saudavel | DSP 45 ms, NN 963 us
+I (30428) INFER: Saudavel | DSP 45 ms, NN 902 us
+I (30548) INFER: Saudavel | DSP 45 ms, NN 959 us
+I (30668) INFER: Saudavel | DSP 44 ms, NN 961 us
+I (30668) INFER: 9 janelas/s
+I (30788) INFER: Saudavel | DSP 44 ms, NN 962 us
+I (30868) ACQ: 100 amostras/s | leituras invalidas=0 | atrasos=0
+I (30908) INFER: Saudavel | DSP 45 ms, NN 1148 us
+I (31028) INFER: Saudavel | DSP 47 ms, NN 962 us
+I (31148) INFER: Saudavel | DSP 45 ms, NN 960 us
+I (31268) INFER: Saudavel | DSP 44 ms, NN 960 us
+I (31388) INFER: Saudavel | DSP 45 ms, NN 964 us
+I (31508) INFER: Saudavel | DSP 44 ms, NN 960 us
+I (31628) INFER: Saudavel | DSP 45 ms, NN 962 us
+I (31748) INFER: Saudavel | DSP 47 ms, NN 963 us
+I (31748) INFER: 9 janelas/s
+I (31868) INFER: Saudavel | DSP 46 ms, NN 961 us
+I (31868) ACQ: 100 amostras/s | leituras invalidas=0 | atrasos=0
+I (31988) INFER: Saudavel | DSP 44 ms, NN 960 us
+I (32108) INFER: Saudavel | DSP 45 ms, NN 908 us
+I (32228) INFER: Saudavel | DSP 44 ms, NN 964 us
+I (32348) INFER: Saudavel | DSP 45 ms, NN 988 us
+I (32468) INFER: Saudavel | DSP 45 ms, NN 965 us
+I (32588) INFER: Saudavel | DSP 46 ms, NN 959 us
+I (32708) INFER: Falha de engrenagem | DSP 44 ms, NN 960 us
+I (32828) INFER: Saudavel | DSP 44 ms, NN 960 us
+I (32828) INFER: 9 janelas/s
+I (32878) ACQ: 101 amostras/s | leituras invalidas=0 | atrasos=0
+I (32948) INFER: Saudavel | DSP 44 ms, NN 964 us
+I (33068) INFER: Saudavel | DSP 47 ms, NN 960 us
+I (33188) INFER: Saudavel | DSP 45 ms, NN 959 us
+I (33308) INFER: Saudavel | DSP 45 ms, NN 962 us
+I (33428) INFER: Saudavel | DSP 44 ms, NN 963 us
+I (33548) INFER: Saudavel | DSP 44 ms, NN 961 us
+I (33668) INFER: Saudavel | DSP 44 ms, NN 962 us
+I (33788) INFER: Saudavel | DSP 45 ms, NN 960 us
+I (33878) ACQ: 100 amostras/s | leituras invalidas=0 | atrasos=0
+I (33908) INFER: Saudavel | DSP 45 ms, NN 962 us
+I (33908) INFER: 9 janelas/s
+I (34028) INFER: Saudavel | DSP 46 ms, NN 963 us
+I (34148) INFER: Saudavel | DSP 45 ms, NN 963 us
+I (34268) INFER: Saudavel | DSP 44 ms, NN 962 us
+I (34388) INFER: Saudavel | DSP 45 ms, NN 965 us
+I (34508) INFER: Saudavel | DSP 45 ms, NN 963 us
+I (34628) INFER: Saudavel | DSP 45 ms, NN 967 us
+I (34748) INFER: Saudavel | DSP 45 ms, NN 965 us
+I (34868) INFER: Saudavel | DSP 45 ms, NN 965 us
+I (34888) ACQ: 101 amostras/s | leituras invalidas=0 | atrasos=0
+I (34988) INFER: Saudavel | DSP 44 ms, NN 904 us
+I (34988) INFER: 9 janelas/s
+I (35108) INFER: Saudavel | DSP 45 ms, NN 966 us
+I (35228) INFER: Saudavel | DSP 45 ms, NN 963 us
+I (35348) INFER: Saudavel | DSP 46 ms, NN 904 us
+I (35468) INFER: Saudavel | DSP 44 ms, NN 901 us
+I (35588) INFER: Saudavel | DSP 45 ms, NN 907 us
+I (35708) INFER: Saudavel | DSP 44 ms, NN 964 us
+I (35828) INFER: Saudavel | DSP 45 ms, NN 964 us
+I (35888) ACQ: 100 amostras/s | leituras invalidas=0 | atrasos=0
+I (35948) INFER: Saudavel | DSP 45 ms, NN 906 us
+I (36068) INFER: Saudavel | DSP 47 ms, NN 959 us
+I (36068) INFER: 9 janelas/s
+I (36188) INFER: Saudavel | DSP 44 ms, NN 962 us
+I (36308) INFER: Saudavel | DSP 44 ms, NN 962 us
+I (36428) INFER: Saudavel | DSP 44 ms, NN 964 us
+I (36548) INFER: Saudavel | DSP 45 ms, NN 964 us
+I (36668) INFER: Saudavel | DSP 45 ms, NN 963 us
+I (36788) INFER: Saudavel | DSP 45 ms, NN 964 us
+I (36888) ACQ: 100 amostras/s | leituras invalidas=0 | atrasos=0
+I (36908) INFER: Saudavel | DSP 45 ms, NN 965 us
+I (37028) INFER: Saudavel | DSP 44 ms, NN 965 us
+I (37148) INFER: Saudavel | DSP 45 ms, NN 960 us
+I (37148) INFER: 9 janelas/s
+I (37268) INFER: Saudavel | DSP 45 ms, NN 960 us
+I (37388) INFER: Saudavel | DSP 45 ms, NN 965 us
+I (37508) INFER: Saudavel | DSP 46 ms, NN 959 us
+I (37628) INFER: Saudavel | DSP 45 ms, NN 964 us
+I (37748) INFER: Saudavel | DSP 45 ms, NN 967 us
+I (37868) INFER: Saudavel | DSP 45 ms, NN 964 us
+I (37898) ACQ: 101 amostras/s | leituras invalidas=0 | atrasos=0
+I (37988) INFER: Saudavel | DSP 45 ms, NN 964 us
+I (38108) INFER: Saudavel | DSP 49 ms, NN 1032 us
+I (38228) INFER: Saudavel | DSP 45 ms, NN 963 us
+I (38228) INFER: 9 janelas/s
+I (38348) INFER: Saudavel | DSP 44 ms, NN 961 us
+I (38468) INFER: Saudavel | DSP 44 ms, NN 964 us
+I (38588) INFER: Saudavel | DSP 45 ms, NN 1213 us
+I (38708) INFER: Saudavel | DSP 45 ms, NN 962 us
+I (38828) INFER: Saudavel | DSP 45 ms, NN 965 us
+I (38898) ACQ: 100 amostras/s | leituras invalidas=0 | atrasos=0
+I (38948) INFER: Saudavel | DSP 45 ms, NN 959 us
+I (39068) INFER: Saudavel | DSP 44 ms, NN 965 us
+I (39188) INFER: Saudavel | DSP 44 ms, NN 967 us
+I (39308) INFER: Saudavel | DSP 45 ms, NN 966 us
+I (39308) INFER: 9 janelas/s
+I (39428) INFER: Saudavel | DSP 45 ms, NN 965 us
+I (39548) INFER: Saudavel | DSP 45 ms, NN 963 us
+I (39668) INFER: Saudavel | DSP 44 ms, NN 963 us
+I (39788) INFER: Saudavel | DSP 44 ms, NN 960 us
+I (39898) ACQ: 100 amostras/s | leituras invalidas=0 | atrasos=0
+I (39908) INFER: Saudavel | DSP 45 ms, NN 965 us
+I (40028) INFER: Saudavel | DSP 45 ms, NN 1075 us
+I (40148) INFER: Saudavel | DSP 45 ms, NN 961 us
+I (40268) INFER: Saudavel | DSP 45 ms, NN 963 us
+I (40388) INFER: Saudavel | DSP 45 ms, NN 965 us
+I (40388) INFER: 9 janelas/s
+I (40508) INFER: Saudavel | DSP 44 ms, NN 962 us
+I (40628) INFER: Saudavel | DSP 45 ms, NN 965 us
+I (40748) INFER: Saudavel | DSP 48 ms, NN 964 us
+I (40868) INFER: Saudavel | DSP 46 ms, NN 961 us
+I (40908) ACQ: 101 amostras/s | leituras invalidas=0 | atrasos=0
+I (40988) INFER: Saudavel | DSP 45 ms, NN 963 us
+I (41108) INFER: Saudavel | DSP 47 ms, NN 965 us
+I (41228) INFER: Saudavel | DSP 44 ms, NN 963 us
+I (41348) INFER: Saudavel | DSP 44 ms, NN 965 us
+I (41468) INFER: Saudavel | DSP 45 ms, NN 962 us
+I (41468) INFER: 9 janelas/s
+I (41588) INFER: Saudavel | DSP 46 ms, NN 961 us
+I (41708) INFER: Saudavel | DSP 45 ms, NN 901 us
+I (41828) INFER: Saudavel | DSP 44 ms, NN 905 us
+I (41908) ACQ: 100 amostras/s | leituras invalidas=0 | atrasos=0
+I (41948) INFER: Saudavel | DSP 45 ms, NN 904 us
+I (42068) INFER: Saudavel | DSP 44 ms, NN 902 us
+I (42188) INFER: Saudavel | DSP 45 ms, NN 905 us
+I (42308) INFER: Saudavel | DSP 45 ms, NN 904 us
+I (42428) INFER: Saudavel | DSP 45 ms, NN 963 us
+I (42548) INFER: Saudavel | DSP 44 ms, NN 902 us
+I (42548) INFER: 9 janelas/s
+I (42668) INFER: Saudavel | DSP 44 ms, NN 965 us
+I (42788) INFER: Saudavel | DSP 45 ms, NN 966 us
+I (42908) INFER: Saudavel | DSP 45 ms, NN 964 us
+I (42908) ACQ: 100 amostras/s | leituras invalidas=0 | atrasos=0
+I (43028) INFER: Saudavel | DSP 45 ms, NN 902 us
+I (43148) INFER: Saudavel | DSP 47 ms, NN 963 us
+I (43268) INFER: Saudavel | DSP 44 ms, NN 902 us
+I (43388) INFER: Saudavel | DSP 45 ms, NN 904 us
+I (43508) INFER: Saudavel | DSP 45 ms, NN 968 us
+I (43628) INFER: Saudavel | DSP 45 ms, NN 966 us
+I (43628) INFER: 9 janelas/s
+I (43748) INFER: Saudavel | DSP 47 ms, NN 960 us
+I (43868) INFER: Saudavel | DSP 45 ms, NN 964 us
+I (43918) ACQ: 101 amostras/s | leituras invalidas=0 | atrasos=0
+I (43988) INFER: Saudavel | DSP 44 ms, NN 965 us
+I (44108) INFER: Saudavel | DSP 45 ms, NN 967 us
+I (44228) INFER: Saudavel | DSP 45 ms, NN 964 us
+I (44348) INFER: Saudavel | DSP 45 ms, NN 962 us
+I (44468) INFER: Saudavel | DSP 45 ms, NN 962 us
+I (44588) INFER: Saudavel | DSP 45 ms, NN 962 us
+I (44708) INFER: Saudavel | DSP 44 ms, NN 961 us
+I (44708) INFER: 9 janelas/s
+I (44828) INFER: Saudavel | DSP 44 ms, NN 959 us
+I (44918) ACQ: 100 amostras/s | leituras invalidas=0 | atrasos=0
+I (44948) INFER: Saudavel | DSP 46 ms, NN 963 us
+I (45068) INFER: Saudavel | DSP 45 ms, NN 960 us
+I (45188) INFER: Saudavel | DSP 45 ms, NN 965 us
+I (45308) INFER: Saudavel | DSP 44 ms, NN 966 us
+I (45428) INFER: Saudavel | DSP 44 ms, NN 963 us
+I (45548) INFER: Saudavel | DSP 44 ms, NN 965 us
+I (45668) INFER: Saudavel | DSP 45 ms, NN 963 us
+I (45788) INFER: Saudavel | DSP 45 ms, NN 963 us
+I (45788) INFER: 9 janelas/s
+I (45908) INFER: Saudavel | DSP 45 ms, NN 962 us
+I (45928) ACQ: 101 amostras/s | leituras invalidas=0 | atrasos=0
+I (46028) INFER: Saudavel | DSP 44 ms, NN 962 us
+I (46148) INFER: Saudavel | DSP 47 ms, NN 964 us
+I (46268) INFER: Saudavel | DSP 44 ms, NN 962 us
+I (46388) INFER: Saudavel | DSP 46 ms, NN 960 us
+I (46508) INFER: Saudavel | DSP 45 ms, NN 963 us
+I (46628) INFER: Saudavel | DSP 45 ms, NN 962 us
+I (46748) INFER: Saudavel | DSP 45 ms, NN 967 us
+I (46868) INFER: Saudavel | DSP 45 ms, NN 963 us
+I (46868) INFER: 9 janelas/s
+I (46928) ACQ: 100 amostras/s | leituras invalidas=0 | atrasos=0
+I (46988) INFER: Saudavel | DSP 45 ms, NN 962 us
+I (47108) INFER: Saudavel | DSP 46 ms, NN 966 us
+I (47228) INFER: Saudavel | DSP 45 ms, NN 901 us
+I (47348) INFER: Saudavel | DSP 44 ms, NN 962 us
+I (47468) INFER: Saudavel | DSP 44 ms, NN 902 us
+I (47588) INFER: Saudavel | DSP 45 ms, NN 969 us
+I (47708) INFER: Saudavel | DSP 45 ms, NN 1812 us
+I (47828) INFER: Saudavel | DSP 45 ms, NN 962 us
+I (47928) ACQ: 100 amostras/s | leituras invalidas=0 | atrasos=0
+I (47948) INFER: Saudavel | DSP 45 ms, NN 903 us
+I (47948) INFER: 9 janelas/s
+I (48068) INFER: Saudavel | DSP 44 ms, NN 965 us
+I (48188) INFER: Saudavel | DSP 52 ms, NN 960 us
+I (48308) INFER: Saudavel | DSP 44 ms, NN 962 us
+I (48428) INFER: Saudavel | DSP 45 ms, NN 961 us
+I (48548) INFER: Saudavel | DSP 45 ms, NN 957 us
+I (48668) INFER: Saudavel | DSP 45 ms, NN 963 us
+I (48788) INFER: Saudavel | DSP 44 ms, NN 963 us
+I (48908) INFER: Saudavel | DSP 44 ms, NN 900 us
+I (48938) ACQ: 101 amostras/s | leituras invalidas=0 | atrasos=0
+I (49028) INFER: Saudavel | DSP 44 ms, NN 902 us
+I (49028) INFER: 9 janelas/s
+I (49148) INFER: Saudavel | DSP 45 ms, NN 898 us
+I (49268) INFER: Saudavel | DSP 46 ms, NN 900 us
+I (49388) INFER: Saudavel | DSP 45 ms, NN 903 us
+I (49508) INFER: Saudavel | DSP 44 ms, NN 902 us
+I (49628) INFER: Saudavel | DSP 45 ms, NN 906 us
+I (49748) INFER: Saudavel | DSP 45 ms, NN 904 us
+I (49868) INFER: Saudavel | DSP 45 ms, NN 903 us
+I (49948) ACQ: 101 amostras/s | leituras invalidas=0 | atrasos=0
+I (49988) INFER: Saudavel | DSP 45 ms, NN 903 us
+I (50108) INFER: Saudavel | DSP 45 ms, NN 908 us
+I (50108) INFER: 9 janelas/s
+I (50228) INFER: Saudavel | DSP 47 ms, NN 902 us
+I (50348) INFER: Saudavel | DSP 44 ms, NN 905 us
+I (50468) INFER: Saudavel | DSP 44 ms, NN 1135 us
+I (50588) INFER: Saudavel | DSP 46 ms, NN 900 us
+I (50708) INFER: Saudavel | DSP 46 ms, NN 905 us
+I (50828) INFER: Saudavel | DSP 44 ms, NN 899 us
+I (50948) INFER: Saudavel | DSP 44 ms, NN 902 us
+I (50948) ACQ: 100 amostras/s | leituras invalidas=0 | atrasos=0
+I (51068) INFER: Saudavel | DSP 44 ms, NN 963 us
+I (51188) INFER: Saudavel | DSP 45 ms, NN 907 us
+I (51188) INFER: 9 janelas/s
+I (51308) INFER: Saudavel | DSP 45 ms, NN 963 us
+I (51428) INFER: Saudavel | DSP 45 ms, NN 900 us
+I (51548) INFER: Saudavel | DSP 44 ms, NN 963 us
+I (51668) INFER: Saudavel | DSP 44 ms, NN 963 us
+I (51788) INFER: Saudavel | DSP 44 ms, NN 959 us
+I (51908) INFER: Saudavel | DSP 45 ms, NN 964 us
+I (51958) ACQ: 101 amostras/s | leituras invalidas=0 | atrasos=0
+I (52028) INFER: Saudavel | DSP 45 ms, NN 960 us
+I (52148) INFER: Saudavel | DSP 45 ms, NN 962 us
+I (52268) INFER: Saudavel | DSP 44 ms, NN 962 us
+I (52268) INFER: 9 janelas/s
+I (52388) INFER: Saudavel | DSP 45 ms, NN 902 us
+I (52508) INFER: Saudavel | DSP 44 ms, NN 963 us
+I (52628) INFER: Saudavel | DSP 45 ms, NN 902 us
+I (52748) INFER: Saudavel | DSP 48 ms, NN 1216 us
+I (52868) INFER: Saudavel | DSP 45 ms, NN 963 us
+I (52958) ACQ: 100 amostras/s | leituras invalidas=0 | atrasos=0
+I (52988) INFER: Saudavel | DSP 45 ms, NN 963 us
+I (53108) INFER: Saudavel | DSP 45 ms, NN 963 us
+I (53228) INFER: Saudavel | DSP 46 ms, NN 962 us
+I (53348) INFER: Saudavel | DSP 45 ms, NN 963 us
+I (53348) INFER: 9 janelas/s
+I (53468) INFER: Saudavel | DSP 45 ms, NN 963 us
+I (53588) INFER: Saudavel | DSP 45 ms, NN 965 us
+I (53708) INFER: Saudavel | DSP 44 ms, NN 963 us
+I (53828) INFER: Saudavel | DSP 44 ms, NN 961 us
+I (53948) INFER: Saudavel | DSP 44 ms, NN 961 us
+I (53968) ACQ: 101 amostras/s | leituras invalidas=0 | atrasos=0
+I (54068) INFER: Saudavel | DSP 45 ms, NN 961 us
+I (54188) INFER: Saudavel | DSP 45 ms, NN 965 us
+I (54308) INFER: Saudavel | DSP 44 ms, NN 964 us
+I (54428) INFER: Saudavel | DSP 44 ms, NN 962 us
+I (54428) INFER: 9 janelas/s
+I (54548) INFER: Saudavel | DSP 44 ms, NN 961 us
+I (54668) INFER: Saudavel | DSP 45 ms, NN 964 us
+I (54788) INFER: Saudavel | DSP 45 ms, NN 965 us
+I (54908) INFER: Saudavel | DSP 45 ms, NN 961 us
+I (54968) ACQ: 100 amostras/s | leituras invalidas=0 | atrasos=0
+I (55028) INFER: Saudavel | DSP 44 ms, NN 963 us
+I (55148) INFER: Saudavel | DSP 45 ms, NN 961 us
+I (55268) INFER: Saudavel | DSP 46 ms, NN 964 us
+I (55388) INFER: Saudavel | DSP 45 ms, NN 1870 us
+I (55508) INFER: Saudavel | DSP 45 ms, NN 900 us
+I (55508) INFER: 9 janelas/s
+I (55628) INFER: Saudavel | DSP 45 ms, NN 902 us
+I (55738) INFER: Saudavel | DSP 45 ms, NN 906 us
+I (55868) INFER: Saudavel | DSP 45 ms, NN 965 us
+I (55968) ACQ: 100 amostras/s | leituras invalidas=0 | atrasos=0
+I (55988) INFER: Saudavel | DSP 45 ms, NN 904 us
+I (56108) INFER: Saudavel | DSP 45 ms, NN 900 us
+I (56228) INFER: Saudavel | DSP 45 ms, NN 902 us
+I (56348) INFER: Saudavel | DSP 45 ms, NN 961 us
+I (56468) INFER: Saudavel | DSP 44 ms, NN 905 us
+I (56588) INFER: Saudavel | DSP 45 ms, NN 963 us
+I (56588) INFER: 9 janelas/s
+I (56708) INFER: Saudavel | DSP 44 ms, NN 904 us
+I (56828) INFER: Saudavel | DSP 45 ms, NN 963 us
+I (56948) INFER: Saudavel | DSP 45 ms, NN 898 us
+I (56978) ACQ: 101 amostras/s | leituras invalidas=0 | atrasos=0
+I (57068) INFER: Saudavel | DSP 45 ms, NN 963 us
+I (57188) INFER: Saudavel | DSP 44 ms, NN 902 us
+I (57308) INFER: Saudavel | DSP 44 ms, NN 964 us
+I (57428) INFER: Saudavel | DSP 44 ms, NN 902 us
+I (57548) INFER: Saudavel | DSP 45 ms, NN 962 us
+I (57668) INFER: Saudavel | DSP 45 ms, NN 902 us
+I (57668) INFER: 9 janelas/s
+I (57788) INFER: Saudavel | DSP 45 ms, NN 960 us
+I (57908) INFER: Saudavel | DSP 44 ms, NN 964 us
+I (57978) ACQ: 100 amostras/s | leituras invalidas=0 | atrasos=0
+I (58028) INFER: Saudavel | DSP 45 ms, NN 962 us
+I (58148) INFER: Saudavel | DSP 45 ms, NN 1181 us
+I (58268) INFER: Saudavel | DSP 47 ms, NN 961 us
+I (58388) INFER: Saudavel | DSP 45 ms, NN 963 us
+I (58508) INFER: Saudavel | DSP 44 ms, NN 963 us
+I (58628) INFER: Saudavel | DSP 45 ms, NN 966 us
+I (58748) INFER: Saudavel | DSP 45 ms, NN 965 us
+I (58748) INFER: 9 janelas/s
+I (58868) INFER: Saudavel | DSP 45 ms, NN 963 us
+I (58978) ACQ: 100 amostras/s | leituras invalidas=0 | atrasos=0
+I (58988) INFER: Saudavel | DSP 45 ms, NN 969 us
+I (59108) INFER: Saudavel | DSP 45 ms, NN 971 us
+I (59228) INFER: Saudavel | DSP 44 ms, NN 962 us
+I (59348) INFER: Saudavel | DSP 44 ms, NN 965 us
+I (59468) INFER: Saudavel | DSP 44 ms, NN 963 us
+I (59588) INFER: Saudavel | DSP 45 ms, NN 965 us
+I (59708) INFER: Saudavel | DSP 45 ms, NN 962 us
+I (59828) INFER: Saudavel | DSP 45 ms, NN 962 us
+I (59828) INFER: 9 janelas/s
+I (59948) INFER: Saudavel | DSP 44 ms, NN 904 us
+I (59988) ACQ: 101 amostras/s | leituras invalidas=0 | atrasos=0
